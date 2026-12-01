@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="AddonConfig.Rules.39ad8827-85d0-5665-5bb9-3fd1f6df587a.Caption" Value="Show elements: Ticket Price, EUR" />
+			<Item Name="AddonConfig.Rules.b6330145-6ca0-4c28-7b42-2fd4f05d9836.Caption" Value="Hide elements: Comment" />
+			<Item Name="Caption" Value="Yacht form page (Business rules)" />
+		</Items>
+	</Group>
+</Resources>

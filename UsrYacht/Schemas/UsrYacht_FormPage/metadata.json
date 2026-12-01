@@ -50,6 +50,27 @@
   "A4": "f82254da-e628-429a-b327-10e3fab83312",
   "A5": "753bc9cc-121d-4c28-ad58-87c79339b57e"
 }
++ MetaData.Schema.B2 {
+  "UId": "f32106af-3ddb-f730-efc8-c2706416aa36",
+  "A2": "PushMeButton_caption",
+  "A3": "f82254da-e628-429a-b327-10e3fab83312",
+  "A4": "f82254da-e628-429a-b327-10e3fab83312",
+  "A5": "753bc9cc-121d-4c28-ad58-87c79339b57e"
+}
++ MetaData.Schema.B2 {
+  "UId": "096519de-a587-1df6-4941-f721ef9eab6c",
+  "A2": "addRecord_qaq50cp_caption",
+  "A3": "f82254da-e628-429a-b327-10e3fab83312",
+  "A4": "f82254da-e628-429a-b327-10e3fab83312",
+  "A5": "753bc9cc-121d-4c28-ad58-87c79339b57e"
+}
++ MetaData.Schema.B2 {
+  "UId": "b74b8642-3024-2a5d-2918-441305b0b563",
+  "A2": "addRecord_a5zqxo4_caption",
+  "A3": "f82254da-e628-429a-b327-10e3fab83312",
+  "A4": "f82254da-e628-429a-b327-10e3fab83312",
+  "A5": "753bc9cc-121d-4c28-ad58-87c79339b57e"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "f82254da-e628-429a-b327-10e3fab83312"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "f82254da-e628-429a-b327-10e3fab83312"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "f82254da-e628-429a-b327-10e3fab83312"
@@ -71,6 +92,9 @@
   "28b62af0-42c3-7085-d7ea-c002b2355529",
   "b53d444e-aab9-2cb5-1d10-eb4211b227f5",
   "8dbbcba9-8e1e-1bdd-6c8b-70a77d701fbc",
+  "f32106af-3ddb-f730-efc8-c2706416aa36",
+  "096519de-a587-1df6-4941-f721ef9eab6c",
+  "b74b8642-3024-2a5d-2918-441305b0b563",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",
