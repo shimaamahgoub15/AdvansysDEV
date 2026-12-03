@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "468f08f7-7942-432e-917b-28c4ee34a309",
+    "Name": "Account",
+    "ModifiedOnUtc": "\/Date(1796313017000)\/",
+    "Parent": {
+      "UId": "25d7c1ab-1de0-4501-b402-02e0e5a72d6e",
+      "Name": "Account"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Account",
+    "DependsOn": []
+  }
+}

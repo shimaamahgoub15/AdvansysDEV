@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c41b58b2-32f9-45ec-a2f4-6869fc3dd4f4",
+    "Name": "Accounts_FormPage",
+    "ModifiedOnUtc": "\/Date(1796313039000)\/",
+    "Parent": {
+      "UId": "22cc919e-9774-4117-b32d-39e829f2f197",
+      "Name": "Accounts_FormPage"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Accounts form page"
+  }
+}
