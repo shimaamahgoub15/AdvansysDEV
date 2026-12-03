@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c37b3b7e-1921-447e-b817-7375927958e4",
+    "Name": "UsrYachtCategoriesStorage",
+    "ModifiedOnUtc": "\/Date(1796298418000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Yacht Categories Storage",
+    "DependsOn": []
+  }
+}

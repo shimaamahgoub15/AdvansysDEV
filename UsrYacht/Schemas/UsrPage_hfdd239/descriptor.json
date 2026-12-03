@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "73daaa87-3c9f-4f90-9410-75ee272b3736",
+    "Name": "UsrPage_hfdd239",
+    "ModifiedOnUtc": "\/Date(1796296973000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacht Rental modal page"
+  }
+}
