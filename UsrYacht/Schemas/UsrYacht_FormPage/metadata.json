@@ -162,6 +162,20 @@
   "A4": "f82254da-e628-429a-b327-10e3fab83312",
   "A5": "753bc9cc-121d-4c28-ad58-87c79339b57e"
 }
++ MetaData.Schema.B2 {
+  "UId": "8e906c8f-154d-c156-2467-b6ec59b154a2",
+  "A2": "RunAverageTicketPriceProcessMenuItem_caption",
+  "A3": "f82254da-e628-429a-b327-10e3fab83312",
+  "A4": "f82254da-e628-429a-b327-10e3fab83312",
+  "A5": "753bc9cc-121d-4c28-ad58-87c79339b57e"
+}
++ MetaData.Schema.B2 {
+  "UId": "4b8fdcc4-d2b3-d46c-23de-0e770248caa8",
+  "A2": "Button_wafo9pv_caption",
+  "A3": "f82254da-e628-429a-b327-10e3fab83312",
+  "A4": "f82254da-e628-429a-b327-10e3fab83312",
+  "A5": "753bc9cc-121d-4c28-ad58-87c79339b57e"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "f82254da-e628-429a-b327-10e3fab83312"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "f82254da-e628-429a-b327-10e3fab83312"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "f82254da-e628-429a-b327-10e3fab83312"
@@ -199,6 +213,8 @@
   "b4059f39-115c-0db6-80d4-8b68191cb6fb",
   "4dff9d9e-de75-1161-2c92-0a164f6a4b49",
   "85dcad5c-51c7-e48f-1bf3-8c746c5eac7b",
+  "8e906c8f-154d-c156-2467-b6ec59b154a2",
+  "4b8fdcc4-d2b3-d46c-23de-0e770248caa8",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",

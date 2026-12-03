@@ -3,6 +3,7 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yacht form page" />
+			<Item Name="LocalizableStrings.Button_wafo9pv_caption.Value" Value="Actions" />
 			<Item Name="LocalizableStrings.CategoriesMultiSelect_404qyne_label.Value" Value="Categories" />
 			<Item Name="LocalizableStrings.ExpansionPanel_0vkk6yl_title.Value" Value="Yacht Rental" />
 			<Item Name="LocalizableStrings.GridDetailAddBtn_61dj09p_caption.Value" Value="New" />
@@ -15,6 +16,7 @@
 			<Item Name="LocalizableStrings.PassengerCountCannotBeLess.Value" Value="Passenger Count Cannot Be Less Than 2" />
 			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price Cannot Be Less than 200 EUR." />
 			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push Me!" />
+			<Item Name="LocalizableStrings.RunAverageTicketPriceProcessMenuItem_caption.Value" Value="Run Average Ticket Price Process" />
 			<Item Name="LocalizableStrings.addRecord_3vc7zlh_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_4gymai2_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_5utrttb_caption.Value" Value="Add new" />
