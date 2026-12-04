@@ -410,9 +410,9 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 						"row": 3,
 						"rowSpan": 1
 					},
-					"type": "crt.Input",
+					"type": "crt.EmailInput",
 					"label": "#ResourceString(Manageremail_label)#",
-					"control": "$PDS_UsrManagerEmail_pqfbs75",
+					"control": "$PDS_UsrManagerEmail_ew1qp0g",
 					"placeholder": "",
 					"tooltip": "",
 					"readonly": true,
@@ -1013,6 +1013,11 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					},
 					"CategoriesMultiSelect_404qyne_List_Items_Predefined_Filter": {
 						"value": null
+					},
+					"PDS_UsrManagerEmail_ew1qp0g": {
+						"modelConfig": {
+							"path": "PDS.UsrManagerEmail_ew1qp0g"
+						}
 					}
 				}
 			},
@@ -1056,6 +1061,10 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							"entitySchemaName": "UsrYacht",
 							"attributes": {
 								"UsrManagerEmail_pqfbs75": {
+									"path": "UsrManager.Email",
+									"type": "ForwardReference"
+								},
+								"UsrManagerEmail_ew1qp0g": {
 									"path": "UsrManager.Email",
 									"type": "ForwardReference"
 								}

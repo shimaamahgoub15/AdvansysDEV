@@ -2,3 +2,4 @@
 !UsrYacht/
 !UsrYacht/**
 !.gitignore
+**/.vs/

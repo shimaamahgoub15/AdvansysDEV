@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UsrYacht")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("10.0.0.858")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("10.0.0.858+56e00aa2cbc90e1165b0ec4da98fa47478236b2e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("10.0.0.858+f938774bc2b1739909cd4cc39b76364f6b0d774b")]
 [assembly: System.Reflection.AssemblyProductAttribute("UsrYacht")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UsrYacht")]
 [assembly: System.Reflection.AssemblyVersionAttribute("10.0.0.858")]

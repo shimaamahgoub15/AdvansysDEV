@@ -1,0 +1,10 @@
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\Bin\UsrYacht.dll
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\Bin\UsrYacht.pdb
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.csproj.AssemblyReference.cache
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.GeneratedMSBuildEditorConfig.editorconfig
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.AssemblyInfoInputs.cache
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.AssemblyInfo.cs
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.csproj.CoreCompileInputs.cache
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.sourcelink.json
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.dll
+C:\CreatioProject\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYacht\Files\obj\Debug\UsrYacht.pdb

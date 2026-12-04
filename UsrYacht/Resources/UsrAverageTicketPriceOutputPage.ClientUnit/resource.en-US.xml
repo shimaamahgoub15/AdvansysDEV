@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Average Ticket Price Output Page" />
+			<Item Name="Parameters.19bf5930-e036-109c-c7f8-a0e27ba8b0aa.Caption" Value="SQL Text" />
+			<Item Name="Parameters.6da0d793-1a4c-836f-670f-b8b2082531ed.Caption" Value="Average Ticket Price , EUR" />
+		</Items>
+	</Group>
+</Resources>
